@@ -17,8 +17,23 @@ flowchart LR
 ## Results
 
 <!-- RESULTS:START -->
-_Not yet measured. Run the pipeline below; `python -m defectcls.report` fills this section
-from `results/metrics.json`._
+Measured on the held-out test split (270 images, never used for training or model selection;
+train 1260 / val 270). Device: cuda, training time 147.0 s,
+best epoch 2 of 6.
+
+| Metric | Value |
+|---|---|
+| Test accuracy | **99.26%** (2 errors) |
+| Test macro F1 | **0.9926** |
+| Best validation accuracy | 100.00% |
+| ONNX vs PyTorch top-1 agreement | 100% on 270 images (max logit diff 6.26e-06) |
+| ONNX model size | 44.7 MB |
+| CPU latency, model only (p50 / p95) | 42.09 ms / 51.72 ms |
+| CPU latency, API end to end (p50 / p95) | 59.07 ms / 69.67 ms |
+
+![Confusion matrix](results/confusion_matrix.png)
+
+Per-class precision and recall: [`results/classification_report.txt`](results/classification_report.txt).
 <!-- RESULTS:END -->
 
 ## How it works

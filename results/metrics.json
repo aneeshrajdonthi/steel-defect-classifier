@@ -1,0 +1,38 @@
+{
+  "test_accuracy": 0.9926,
+  "test_macro_f1": 0.9926,
+  "best_val_accuracy": 1.0,
+  "best_epoch": 2,
+  "epochs_run": 6,
+  "train_seconds": 147.0,
+  "device": "cuda",
+  "pretrained": true,
+  "n_images": {
+    "train": 1260,
+    "val": 270,
+    "test": 270
+  },
+  "test_errors": 2,
+  "mlflow_run_id": "91aac2afdc544789a78e6dfc1d940719",
+  "onnx_parity": {
+    "images": 270,
+    "top1_agreement": 1.0,
+    "max_abs_logit_diff": 6.258487701416016e-06,
+    "onnx_size_mb": 44.7
+  },
+  "latency_cpu": {
+    "onnx_model_only": {
+      "p50_ms": 42.09,
+      "p95_ms": 51.72,
+      "p99_ms": 88.57
+    },
+    "api_end_to_end": {
+      "p50_ms": 59.07,
+      "p95_ms": 69.67,
+      "p99_ms": 93.21
+    },
+    "requests": 300,
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "threads": "onnxruntime default"
+  }
+}
