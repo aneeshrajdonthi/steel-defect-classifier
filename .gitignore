@@ -1,0 +1,9 @@
+data/
+artifacts/
+mlruns/
+mlartifacts/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+mlflow.db
